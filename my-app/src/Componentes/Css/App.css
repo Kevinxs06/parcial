@@ -1,0 +1,23 @@
+
+body{
+    border: solid 5px black;
+    background-color: lightblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.todop{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.productoz{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+}
+
+.carrote{
+    margin: 50px;
+}
